@@ -243,8 +243,8 @@
 
     <div class="more">
       <div><svg class="i" aria-hidden="true"><use href="#i-cpu"/></svg><span><h3>Local models, no key</h3><p>Manage Ollama inside the app: start it, download, delete and unload models. LM Studio, LM Studio Bionic and Jan need no key and are found automatically; if one's server is off, the Models screen starts LM Studio's or opens Jan for you.</p></span></div>
-      <div><svg class="i" aria-hidden="true"><use href="#i-plug"/></svg><span><h3>Outside tools over MCP</h3><p>Add stdio MCP servers yourself, or ask for one in Hyper Mode. The Browser checks preset lets the agent click through your local web app and take screenshots.</p></span></div>
-      <div><svg class="i" aria-hidden="true"><use href="#i-chat"/></svg><span><h3>Streaming chat</h3><p>Replies stream in, with a Stop button, Markdown and code you can copy. History survives a restart; pin, archive or delete chats.</p></span></div>
+      <div><svg class="i" aria-hidden="true"><use href="#i-plug"/></svg><span><h3>Outside tools over MCP</h3><p>Programs on your computer or online services like GitHub, Notion and TinyFish, with a browser sign-in kept in your keychain. They start only when a task needs them. The Browser checks preset lets the agent click through your local web app.</p></span></div>
+      <div><svg class="i" aria-hidden="true"><use href="#i-chat"/></svg><span><h3>Streaming chat</h3><p>Replies stream in, with a Stop button, Markdown and code you can copy. If a reply fails on a limit, retry it with another model and carry on. History survives a restart.</p></span></div>
       <div><svg class="i" aria-hidden="true"><use href="#i-clip"/></svg><span><h3>Attachments</h3><p>Images, code files and PDFs, up to five per message. PDFs are read in a separate, capped process so a bad file can't freeze the app.</p></span></div>
       <div><svg class="i" aria-hidden="true"><use href="#i-palette"/></svg><span><h3>Six themes</h3><p>Dark, Light, Glass, Soft, Cyber and Elegant, or follow your system setting.</p></span></div>
       <div><svg class="i" aria-hidden="true"><use href="#i-feather"/></svg><span><h3>Light on memory</h3><p>Built on Tauri and Rust. About 128 MB of RAM at idle on Windows, so your memory goes to the models.</p></span></div>
@@ -268,7 +268,7 @@
     <p class="sub">Keys and code are the two things this app can't get wrong, so the rules are strict.</p>
     <ul class="rules">
       <li><svg class="i" aria-hidden="true"><use href="#i-check"/></svg><span>API keys live only in your OS keychain. The app keeps the last four characters and nothing else.</span></li>
-      <li><svg class="i" aria-hidden="true"><use href="#i-check"/></svg><span>A key is sent only to its own provider, over HTTPS. Keys are never logged. Local servers on your computer, like LM Studio or Jan, need no key at all.</span></li>
+      <li><svg class="i" aria-hidden="true"><use href="#i-check"/></svg><span>A key is sent only to its own provider, over HTTPS. Keys are never logged. Sign-ins to online tools stay in the keychain too. Local servers like LM Studio or Jan need no key at all.</span></li>
       <li><svg class="i" aria-hidden="true"><use href="#i-check"/></svg><span>In the workspace, the AI opens only files in the folder you opened. Paths that escape it with <code>..</code> or a symlink are refused.</span></li>
       <li><svg class="i" aria-hidden="true"><use href="#i-check"/></svg><span>Every command the model wants to run shows you the exact command and waits for you, unless you turn that off.</span></li>
       <li><svg class="i" aria-hidden="true"><use href="#i-check"/></svg><span>Files that look like secrets, such as <code>.env</code> files and private keys, are kept out of the model's reach.</span></li>
