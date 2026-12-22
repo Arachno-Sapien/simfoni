@@ -255,7 +255,7 @@
 <section>
   <div class="wrap">
     <h2>Bring any model</h2>
-    <p class="sub">Cloud and local models share one picker. Each gets an Effort setting, sent to its provider in that provider's own form.</p>
+    <p class="sub">Cloud and local models share one picker. Each gets an Effort setting, sent to its provider in that provider's own form. <b>Open in…</b> also puts your own cloud models to work in Claude Code, Codex and other coding agents, without giving them your key.</p>
     <div class="providers">
       <span>OpenAI</span><span>Anthropic</span><span>OpenRouter</span><span>Groq</span><span>DeepSeek</span><span>Gemini</span><span>Ollama</span><span>LM Studio</span><span>LM Studio Bionic</span><span>Jan</span><span class="alt">Any OpenAI-compatible endpoint</span>
     </div>
@@ -269,6 +269,7 @@
     <ul class="rules">
       <li><svg class="i" aria-hidden="true"><use href="#i-check"/></svg><span>API keys live only in your OS keychain. The app keeps the last four characters and nothing else.</span></li>
       <li><svg class="i" aria-hidden="true"><use href="#i-check"/></svg><span>A key is sent only to its own provider, over HTTPS. Keys are never logged. Sign-ins to online tools stay in the keychain too. Local servers like LM Studio or Jan need no key at all.</span></li>
+      <li><svg class="i" aria-hidden="true"><use href="#i-check"/></svg><span>A coding agent you open on a cloud model never gets your key. It gets a temporary one that stops working when you close its tab.</span></li>
       <li><svg class="i" aria-hidden="true"><use href="#i-check"/></svg><span>In the workspace, the AI opens only files in the folder you opened. Paths that escape it with <code>..</code> or a symlink are refused.</span></li>
       <li><svg class="i" aria-hidden="true"><use href="#i-check"/></svg><span>Every command the model wants to run shows you the exact command and waits for you, unless you turn that off.</span></li>
       <li><svg class="i" aria-hidden="true"><use href="#i-check"/></svg><span>Files that look like secrets, such as <code>.env</code> files and private keys, are kept out of the model's reach.</span></li>
