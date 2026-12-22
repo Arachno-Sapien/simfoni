@@ -212,7 +212,7 @@
       <article>
         <span class="tile"><svg class="i" aria-hidden="true"><use href="#i-folder-tree"/></svg></span>
         <h3>Coding workspace</h3>
-        <p>Open a folder, browse it in a file tree that respects .gitignore, and edit in tabs. The AI panel sees your open file and selection.</p>
+        <p>Open a folder, browse it in a file tree that respects .gitignore, and edit in tabs. The AI panel sees your open file and selection, and follows the project's AGENTS.md or CLAUDE.md once you say yes.</p>
       </article>
       <article>
         <span class="tile"><svg class="i" aria-hidden="true"><use href="#i-diff"/></svg></span>
@@ -244,7 +244,7 @@
     <div class="more">
       <div><svg class="i" aria-hidden="true"><use href="#i-cpu"/></svg><span><h3>Local models, no key</h3><p>Manage Ollama inside the app: start it, download, delete and unload models. Have Claude Code, Codex, OpenCode or another coding agent? <b>Open in…</b> runs it on your local model, in a tab in your project. LM Studio, LM Studio Bionic and Jan need no key and are found automatically; if one's server is off, the Models screen starts LM Studio's or opens Jan for you.</p></span></div>
       <div><svg class="i" aria-hidden="true"><use href="#i-plug"/></svg><span><h3>Outside tools over MCP</h3><p>Programs on your computer or online services like GitHub, Notion and TinyFish, with a browser sign-in kept in your keychain. They start only when a task needs them. The Browser checks preset lets the agent click through your local web app.</p></span></div>
-      <div><svg class="i" aria-hidden="true"><use href="#i-chat"/></svg><span><h3>Streaming chat</h3><p>Replies stream in, with a Stop button, Markdown and code you can copy. If a reply fails on a limit, retry it with another model and carry on. History survives a restart.</p></span></div>
+      <div><svg class="i" aria-hidden="true"><use href="#i-chat"/></svg><span><h3>Streaming chat</h3><p>Replies stream in, with a Stop button, Markdown and code you can copy. Edit a message, try a reply again, or retry a failed one with another model. History survives a restart, and a chat saves as a Markdown file.</p></span></div>
       <div><svg class="i" aria-hidden="true"><use href="#i-clip"/></svg><span><h3>Attachments</h3><p>Images, code files and PDFs, up to five per message. PDFs are read in a separate, capped process so a bad file can't freeze the app.</p></span></div>
       <div><svg class="i" aria-hidden="true"><use href="#i-palette"/></svg><span><h3>Six themes</h3><p>Dark, Light, Glass, Soft, Cyber and Elegant, or follow your system setting.</p></span></div>
       <div><svg class="i" aria-hidden="true"><use href="#i-feather"/></svg><span><h3>Light on memory</h3><p>Built on Tauri and Rust. About 128 MB of RAM at idle on Windows, so your memory goes to the models.</p></span></div>
@@ -255,7 +255,7 @@
 <section>
   <div class="wrap">
     <h2>Bring any model</h2>
-    <p class="sub">Cloud and local models share one picker. Each gets an Effort setting, sent to its provider in that provider's own form. <b>Open in…</b> also puts your own cloud models to work in Claude Code, Codex and other coding agents, without giving them your key.</p>
+    <p class="sub">Cloud and local models share one picker. Each gets an Effort setting, sent to its provider in that provider's own form. Your own instructions, written once in Settings, go with every chat and task. <b>Open in…</b> also puts your own cloud models to work in Claude Code, Codex and other coding agents, without giving them your key.</p>
     <div class="providers">
       <span>OpenAI</span><span>Anthropic</span><span>OpenRouter</span><span>Groq</span><span>DeepSeek</span><span>Gemini</span><span>Ollama</span><span>LM Studio</span><span>LM Studio Bionic</span><span>Jan</span><span class="alt">Any OpenAI-compatible endpoint</span>
     </div>
@@ -274,6 +274,7 @@
       <li><svg class="i" aria-hidden="true"><use href="#i-check"/></svg><span>Every command the model wants to run shows you the exact command and waits for you, unless you turn that off.</span></li>
       <li><svg class="i" aria-hidden="true"><use href="#i-check"/></svg><span>Files that look like secrets, such as <code>.env</code> files and private keys, are kept out of the model's reach.</span></li>
       <li><svg class="i" aria-hidden="true"><use href="#i-check"/></svg><span>Model replies render as Markdown with raw HTML off, so a reply can't run scripts.</span></li>
+      <li><svg class="i" aria-hidden="true"><use href="#i-check"/></svg><span>A project's AGENTS.md or CLAUDE.md is followed only after you say yes, and asked about again when it changes. It can't skip an approval.</span></li>
     </ul>
     <p class="note"><a href="#hyper">Hyper Mode</a> is the exception: you switch it on, and commands run without asking and can reach beyond the folder. It starts off every time you open the app. Coding agents you start with <b>Open in…</b> follow their own permission rules, and some don't ask before they act; the app's approvals don't cover them.</p>
     <p class="note">No git in the folder? The app warns you before the first AI edit. Full details in the <a href="https://github.com/Arachno-Sapien/A.I.D.P/blob/main/docs/security.md">security notes</a>.</p>
